@@ -35,3 +35,14 @@ try {
     print("[AETHERIUM] Eclipse T5 failed to load: " + error);
 }
 
+// Mono T1
+
+require("cosmetics/mono-t1");
+
+print("[AETHERIUM] Mono T1 cosmetic loaded!");
+
+// Poly T2
+require("cosmetics/poly-t2");
+
+print("[AETHERIUM] Poly T2 cosmetic loaded!");
+

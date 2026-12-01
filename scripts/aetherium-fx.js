@@ -1,24 +1,5 @@
 "use strict";
 
-// ==========================================================
-// AETHERIUM - UNIVERSAL COSMETIC ANIMATION CONTROLLER
-// Shared by Flare / Horizon / Zenith / Antumbra / Eclipse.
-//
-// Load from a cosmetic script with:   var AFX = require("aetherium-fx");
-// (Mindustry caches a required module, so the controller exists once and the
-//  UnitDestroyEvent listener below is registered once.)
-//
-// What lives here (shared):
-//   - HealthStateController   continuous 100% -> 0% visual state per unit
-//   - Color transition        relative to each cosmetic's own palette
-//   - FlickerController       irregular, per-component, health-scaled
-//   - Lifecycle               per-unit state, exactly-once destruction, cleanup
-//   - DestructionOverlay      overload -> implosion -> singularity -> explosion
-//
-// What stays in the cosmetic files: their sprites, idle drawing, and their own
-// death artwork. Cosmetics only hand this module a small config.
-// ==========================================================
-
 // ---------- tunables ----------
 var WARN_START = 0.60;   // below this the warning ramp begins
 var CRIT_START = 0.30;   // below this the critical ramp begins
