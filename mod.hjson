@@ -1,0 +1,8 @@
+
+name: aetherium
+displayName: Aetherium
+author: Zys Development
+description: A total conversion mod for Mindustry.
+version: "0.1.0"
+minGameVersion: 160
+hidden: false
